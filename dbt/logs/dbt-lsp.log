@@ -1,0 +1,213 @@
+==================== 2026-11-27T20:54:05.474625Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-11-27T20:54:05.477396Z | 5974e968-070c-4c2c-940c-8f906b6d2dec ====================
+20:54:05.478411 [info ]: Starting dbt LSP server
+20:54:05.478831 [info ]: Connecting to LSP client on port 8000
+20:54:05.482884 [info ]: Successfully connected to LSP client
+20:54:05.483389 [info ]: Creating LSP service...
+20:54:05.491894 [info ]: Creating LSP server...
+20:54:05.491925 [info ]: Starting LSP server...
+20:54:05.580937 [info ]: Loading profiles.yml
+==================== 2026-11-27T20:54:05.697457Z | 600c6ff6-b084-4ff5-ad97-12697a7ba6b6 ====================
+20:54:05.701503 [info ]: Started loading project
+20:54:05.713745 [info ]: Loading profiles.yml
+20:54:05.791474 [debug]:    Started loading packages
+20:54:05.806694 [debug]:     Loaded [  0.02s] packages
+20:54:05.818879 [info ]: Finished loading project [  0.12s]
+20:54:05.824322 [info ]: Started parsing (12 nodes)
+20:54:05.944784 [debug]:    Started building model nodes
+20:54:05.944793 [debug]:    Started building model nodes
+20:54:05.945492 [debug]:   Finished [  0.00s] building model nodes
+20:54:05.945492 [debug]:   Finished [  0.00s] building model nodes
+20:54:05.951301 [debug]:    Started resolving data tests
+20:54:05.951303 [debug]:    Started resolving data tests
+20:54:05.952022 [debug]:   Finished [  0.00s] resolving data tests
+20:54:05.952022 [debug]:   Finished [  0.00s] resolving data tests
+20:54:05.955524 [debug]: Finished parsing models/schema.yml [  0.02s]
+20:54:05.969274 [debug]: Finished parsing models/sources.yml [  0.01s]
+20:54:05.990406 [debug]: Finished parsing models/unit_tests.yml [  0.02s]
+20:54:06.044975 [debug]: Finished parsing models/fct_quote.sql [  0.04s]
+20:54:06.054587 [debug]: Finished parsing models/mart_insurer_daily.sql [  0.01s]
+20:54:06.066188 [debug]:    Started building model nodes
+20:54:06.075798 [debug]:   Finished [  0.01s] building model nodes
+20:54:06.077057 [debug]:    Started resolving data tests
+20:54:06.077558 [debug]: Finished parsing models/mart_request_comparison.sql [  0.02s]
+20:54:06.086251 [debug]: Finished parsing tests/assert_available_quotes.sql [  0.01s]
+20:54:06.096736 [debug]: Finished parsing tests/assert_comparison_flags.sql [  0.01s]
+20:54:06.104040 [debug]: Finished parsing tests/assert_daily_totals.sql [  0.01s]
+20:54:06.115504 [debug]: Finished parsing tests/assert_request_totals.sql [  0.01s]
+20:54:06.127991 [debug]: Finished parsing tests/assert_source_contracts.sql [  0.01s]
+20:54:06.150873 [debug]: Finished parsing tests/assert_source_preserved.sql [  0.02s]
+20:54:06.150913 [debug]:   Finished [  0.07s] resolving data tests
+20:54:06.152488 [debug]:    Started typechecking macros
+20:54:06.507698 [debug]:   Finished [  0.36s] typechecking macros
+20:54:06.516658 [info ]: Finished parsing [  0.69s] (12 nodes, 0 skipped, 0 errors)
+20:54:06.521044 [info ]: Cached model count updated: 3 models (estimate)
+20:54:06.521064 [info ]: Cached model count updated: 3 models (accurate)
+20:54:06.523313 [info ]: Started scheduling
+20:54:06.528721 [info ]: Finished scheduling [  0.01s]
+20:54:06.528781 [debug]: Compilation - 0 nodes selected: {}
+20:54:06.529371 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+20:54:06.529571 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+20:54:06.529774 [info ]: Started scheduling
+20:54:06.530123 [info ]: Finished scheduling [  0.00s]
+20:54:06.535061 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "HC_DEMO", schema: "RAW", table: "REQUESTS" }) and interval: None
+20:54:06.535397 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "HC_DEMO", schema: "RAW", table: "PLANS" }) and interval: None
+20:54:06.535405 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "HC_DEMO", schema: "RAW", table: "QUOTES" }) and interval: None
+20:54:06.557481 [info ]: Started building task graph
+20:54:06.560522 [info ]: Finished building task graph [  0.00s]
+20:54:06.617938 [info ]: Started scheduling
+20:54:06.618023 [info ]: Finished scheduling [  0.00s]
+20:54:06.619103 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'native' [921ms]
+20:54:06.619239 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-27T20:54:08.184648Z | acac22c9-b576-438a-a086-bba55ad6620d ====================
+20:54:08.184772 [info ]: Started loading project
+20:54:08.185663 [info ]: Loading profiles.yml
+20:54:08.197345 [info ]: Finished loading project [  0.01s]
+20:54:08.240175 [info ]: Cached model count updated: 3 models (estimate)
+20:54:08.240213 [info ]: Cached model count updated: 3 models (accurate)
+20:54:08.240322 [info ]: Started scheduling
+20:54:08.240510 [info ]: Finished scheduling [  0.00s]
+20:54:08.240537 [debug]: Compilation - 3 nodes selected: {"model.health_insurance_comparison.fct_quote", "model.health_insurance_comparison.mart_insurer_daily", "model.health_insurance_comparison.mart_request_comparison"}
+20:54:08.246466 [info ]: Started building task graph
+20:54:08.248823 [info ]: Finished building task graph [  0.00s]
+20:54:08.253406 [info ]: Started rendering (3 nodes)
+20:54:08.253945 [info ]: Started model APP.mart_request_comparison
+20:54:08.254361 [debug]: Started rendering model APP.mart_request_comparison
+20:54:08.254877 [info ]: Started model APP.mart_insurer_daily
+20:54:08.254893 [debug]: Started rendering model APP.mart_insurer_daily
+20:54:08.254921 [info ]: Started model APP.fct_quote
+20:54:08.254941 [debug]: Started rendering model APP.fct_quote
+20:54:08.269997 [debug]: Compiled SQL for node model.health_insurance_comparison.mart_insurer_daily at target\.lsp\compiled\health_insurance_comparison\models\mart_insurer_daily.sql
+20:54:08.270640 [debug]: Compiled SQL for node model.health_insurance_comparison.mart_request_comparison at target\.lsp\compiled\health_insurance_comparison\models\mart_request_comparison.sql
+20:54:08.271736 [debug]: Compiled SQL for node model.health_insurance_comparison.fct_quote at target\.lsp\compiled\health_insurance_comparison\models\fct_quote.sql
+20:54:08.274889 [debug]: Finished rendering [  0.02s] model APP.fct_quote [success]
+20:54:08.280190 [info ]: Started analyzing (3 nodes)
+20:54:08.280233 [debug]: Started analyzing model APP.fct_quote
+20:54:08.280308 [debug]: Finished rendering [  0.03s] model APP.mart_insurer_daily [success]
+20:54:08.280347 [debug]: Started analyzing model APP.mart_insurer_daily
+20:54:08.280385 [debug]: Finished rendering [  0.03s] model APP.mart_request_comparison [success]
+20:54:08.280407 [info ]: Finished rendering [  0.03s] (3 nodes, 0 skipped, 0 errors)
+20:54:08.280429 [debug]: Started analyzing model APP.mart_request_comparison
+20:54:08.339747 [debug]: Finished analyzing [  0.06s] model APP.mart_request_comparison [success]
+20:54:08.339796 [info ]:  Succeeded model APP.mart_request_comparison (table) [1 of 3 in 0.09s]
+20:54:08.342127 [debug]: Finished analyzing [  0.06s] model APP.mart_insurer_daily [success]
+20:54:08.342173 [info ]:  Succeeded model APP.mart_insurer_daily (table) [2 of 3 in 0.09s]
+20:54:08.361322 [debug]: Finished analyzing [  0.08s] model APP.fct_quote [success]
+20:54:08.361380 [info ]: Finished analyzing [  0.08s] (3 nodes, 0 skipped, 0 errors)
+20:54:08.361394 [info ]:  Succeeded model APP.fct_quote (table) [3 of 3 in 0.10s]
+20:54:08.369796 [info ]: Started scheduling
+20:54:08.369937 [info ]: Finished scheduling [  0.00s]
+20:54:08.370046 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'native' [185ms]
+Processed: 3 models
+Summary: 3 total | 3 success
+20:54:08.370526 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-27T20:54:35.863524Z | 0cb54a5b-91f6-426b-8f00-1f27a2000ce1 ====================
+20:54:35.863620 [info ]: Started loading project
+20:54:35.864807 [info ]: Loading profiles.yml
+20:54:35.874854 [info ]: Finished loading project [  0.01s]
+==================== 2026-11-27T20:54:35.878384Z | 485da8a3-1f0d-43ff-bf9e-026ae94eee3e ====================
+20:54:35.878430 [info ]: Started loading project
+20:54:35.879014 [info ]: Loading profiles.yml
+20:54:35.891913 [debug]:    Started loading packages
+20:54:35.896467 [debug]:     Loaded [  0.00s] packages
+20:54:35.897793 [info ]: Finished loading project [  0.02s]
+20:54:35.898481 [info ]: Started parsing (12 nodes)
+20:54:35.967871 [debug]: Finished parsing models/schema.yml [  0.00s]
+20:54:35.968448 [debug]:    Started building model nodes
+20:54:35.968480 [debug]:   Finished [  0.00s] building model nodes
+20:54:35.968637 [debug]:    Started building model nodes
+20:54:35.968684 [debug]:   Finished [  0.00s] building model nodes
+20:54:35.968697 [debug]: Finished parsing models/sources.yml [  0.00s]
+20:54:35.969732 [debug]:    Started resolving data tests
+20:54:35.969807 [debug]:   Finished [  0.00s] resolving data tests
+20:54:35.970157 [debug]:    Started resolving data tests
+20:54:35.970261 [debug]:   Finished [  0.00s] resolving data tests
+20:54:35.972454 [debug]: Finished parsing models/unit_tests.yml [  0.00s]
+20:54:35.975654 [debug]: Finished parsing models/fct_quote.sql [  0.00s]
+20:54:35.976336 [debug]: Finished parsing models/mart_insurer_daily.sql [  0.00s]
+20:54:35.977015 [debug]:    Started building model nodes
+20:54:35.978755 [debug]:   Finished [  0.00s] building model nodes
+20:54:35.979704 [debug]:    Started resolving data tests
+20:54:35.979854 [debug]: Finished parsing models/mart_request_comparison.sql [  0.00s]
+20:54:35.980540 [debug]: Finished parsing tests/assert_available_quotes.sql [  0.00s]
+20:54:35.981797 [debug]: Finished parsing tests/assert_comparison_flags.sql [  0.00s]
+20:54:35.983231 [debug]: Finished parsing tests/assert_daily_totals.sql [  0.00s]
+20:54:35.984258 [debug]: Finished parsing tests/assert_request_totals.sql [  0.00s]
+20:54:35.985077 [debug]: Finished parsing tests/assert_source_contracts.sql [  0.00s]
+20:54:35.991916 [debug]: Finished parsing tests/assert_source_preserved.sql [  0.01s]
+20:54:35.991947 [debug]:   Finished [  0.01s] resolving data tests
+20:54:35.993002 [debug]:    Started typechecking macros
+20:54:36.257487 [debug]:   Finished [  0.26s] typechecking macros
+20:54:36.259479 [info ]: Finished parsing [  0.36s] (12 nodes, 0 skipped, 0 errors)
+20:54:36.259971 [info ]: Cached model count updated: 3 models (estimate)
+20:54:36.259986 [info ]: Cached model count updated: 3 models (accurate)
+20:54:36.260048 [info ]: Started scheduling
+20:54:36.260152 [info ]: Finished scheduling [  0.00s]
+20:54:36.260178 [debug]: Compilation - 0 nodes selected: {}
+20:54:36.260204 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+20:54:36.260235 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+20:54:36.260262 [info ]: Started scheduling
+20:54:36.260356 [info ]: Finished scheduling [  0.00s]
+20:54:36.260518 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "HC_DEMO", schema: "RAW", table: "QUOTES" }) and interval: None
+20:54:36.260528 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "HC_DEMO", schema: "RAW", table: "PLANS" }) and interval: None
+20:54:36.260546 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "HC_DEMO", schema: "RAW", table: "REQUESTS" }) and interval: None
+20:54:36.262333 [info ]: Started building task graph
+20:54:36.262369 [info ]: Finished building task graph [  0.00s]
+20:54:36.271894 [info ]: Started scheduling
+20:54:36.271968 [info ]: Finished scheduling [  0.00s]
+20:54:36.272121 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'native' [393ms]
+20:54:36.272177 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'native' [408ms]
+20:54:36.276843 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-27T20:54:37.843747Z | a5c6049d-fa66-435d-90af-3bf7181baeca ====================
+20:54:37.843849 [info ]: Started loading project
+20:54:37.844795 [info ]: Loading profiles.yml
+20:54:37.854310 [info ]: Finished loading project [  0.01s]
+20:54:37.893572 [info ]: Cached model count updated: 3 models (estimate)
+20:54:37.893605 [info ]: Cached model count updated: 3 models (accurate)
+20:54:37.893686 [info ]: Started scheduling
+20:54:37.893845 [info ]: Finished scheduling [  0.00s]
+20:54:37.893876 [debug]: Compilation - 3 nodes selected: {"model.health_insurance_comparison.fct_quote", "model.health_insurance_comparison.mart_insurer_daily", "model.health_insurance_comparison.mart_request_comparison"}
+20:54:37.896772 [info ]: Started building task graph
+20:54:37.896866 [info ]: Finished building task graph [  0.00s]
+20:54:37.899417 [info ]: Started rendering (3 nodes)
+20:54:37.899454 [info ]: Started model APP.mart_request_comparison
+20:54:37.899477 [debug]: Started rendering model APP.mart_request_comparison
+20:54:37.899511 [info ]: Started model APP.mart_insurer_daily
+20:54:37.899527 [debug]: Started rendering model APP.mart_insurer_daily
+20:54:37.899550 [info ]: Started model APP.fct_quote
+20:54:37.899569 [debug]: Started rendering model APP.fct_quote
+20:54:37.904407 [debug]: Compiled SQL for node model.health_insurance_comparison.fct_quote at target\.lsp\compiled\health_insurance_comparison\models\fct_quote.sql
+20:54:37.904667 [debug]: Finished rendering [  0.01s] model APP.fct_quote [success]
+20:54:37.904723 [info ]: Started analyzing (3 nodes)
+20:54:37.904740 [debug]: Started analyzing model APP.fct_quote
+20:54:37.904816 [debug]: Compiled SQL for node model.health_insurance_comparison.mart_insurer_daily at target\.lsp\compiled\health_insurance_comparison\models\mart_insurer_daily.sql
+20:54:37.904967 [debug]: Finished rendering [  0.01s] model APP.mart_insurer_daily [success]
+20:54:37.905004 [debug]: Started analyzing model APP.mart_insurer_daily
+20:54:37.906497 [debug]: Compiled SQL for node model.health_insurance_comparison.mart_request_comparison at target\.lsp\compiled\health_insurance_comparison\models\mart_request_comparison.sql
+20:54:37.906797 [debug]: Finished analyzing [  0.00s] model APP.mart_insurer_daily [success]
+20:54:37.906827 [info ]:  Succeeded model APP.mart_insurer_daily (table) [2 of 3 in 0.01s]
+20:54:37.906933 [debug]: Finished rendering [  0.01s] model APP.mart_request_comparison [success]
+20:54:37.906976 [info ]: Finished rendering [  0.01s] (3 nodes, 0 skipped, 0 errors)
+20:54:37.907010 [debug]: Started analyzing model APP.mart_request_comparison
+20:54:37.910284 [debug]: Finished analyzing [  0.00s] model APP.mart_request_comparison [success]
+20:54:37.910327 [info ]:  Succeeded model APP.mart_request_comparison (table) [1 of 3 in 0.01s]
+20:54:37.913120 [debug]: Finished analyzing [  0.01s] model APP.fct_quote [success]
+20:54:37.913145 [info ]: Finished analyzing [  0.01s] (3 nodes, 0 skipped, 0 errors)
+20:54:37.913156 [info ]:  Succeeded model APP.fct_quote (table) [3 of 3 in 0.01s]
+20:54:37.920716 [info ]: Started scheduling
+20:54:37.920824 [info ]: Finished scheduling [  0.00s]
+20:54:37.920891 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'native' [77ms]
+Processed: 3 models
+Summary: 3 total | 3 success
+20:54:37.921020 [info ]: Cached model count updated: 3 models (accurate)
+20:54:38.262882 [info ]: Loading profiles.yml
